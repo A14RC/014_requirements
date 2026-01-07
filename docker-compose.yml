@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  gym_db_final:
+    image: postgres:15
+    container_name: gym_postgres_final
+    environment:
+      POSTGRES_USER: arrc
+      POSTGRES_PASSWORD: arrc
+      POSTGRES_DB: gym_db
+    ports:
+      - "5435:5432"
+    volumes:
+      - gym_data_v2:/var/lib/postgresql/data
+
+volumes:
+  gym_data_v2:

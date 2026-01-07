@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: gym-membership-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5435/gym_db
+    username: arrc
+    password: arrc
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        naming:
+          physical-strategy: org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy
+
+  jackson:
+    property-naming-strategy: SNAKE_CASE
